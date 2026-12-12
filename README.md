@@ -6,13 +6,11 @@
 
 Tenho experiência no desenvolvimento de aplicações utilizando Angular, C#, .NET, SQL Server e Git, atuando em todas as etapas do ciclo de desenvolvimento de software. Trabalho com metodologias ágeis (Scrum e Kanban) e aplico conceitos de Clean Code, SOLID e boas práticas de arquitetura para entregar soluções robustas, performáticas e de fácil manutenção.
 
-🎓 Atualmente curso uma pós-graduação em Ciência de Dados e Inteligência Artificial, aprofundando conhecimentos em análise de dados, machine learning e tecnologias orientadas por IA.
-
 🚀 Estou sempre em busca de novos desafios, oportunidades de crescimento e projetos que unam engenharia de software, inovação e inteligência artificial.
 
 
 <p align="left">
-   <a href = "mailto:devrm.tech@gmail.com">
+   <a href = "mailto:contatolumoscode@gmail.com">
         <img 
             src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"
         />
